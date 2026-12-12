@@ -4,3 +4,6 @@
 *#
 *.elc
 auto-save-list/
+
+# JetBrains IDE files
+.idea/

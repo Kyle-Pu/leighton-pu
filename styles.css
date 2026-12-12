@@ -22,12 +22,30 @@ body {
 /* Adjust the styles for the "About Me" section */
 #about .about-content {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
+    gap: 24px;
 }
 
 #about img {
-    max-width: 100px; /* Adjust the image size as needed */
-    margin-right: 20px; /* Add some space between the image and the text */
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.profile-links {
+    margin-top: 12px;
+    font-size: 0.95rem;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 #particles-js {
@@ -58,6 +76,13 @@ header h1 {
     font-size: 32px;
 }
 
+header .subtitle {
+    margin-top: 4px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
 nav ul {
     list-style: none;
     margin: 0;
@@ -72,6 +97,10 @@ nav li {
 nav a {
     text-decoration: none;
     color: #fff;
+}
+
+nav a:hover {
+    text-decoration: underline;
 }
 
 /* Add background-color back to the sections and adjust opacity */
@@ -90,9 +119,62 @@ section:nth-child(odd) {
     background-color: rgba(255, 255, 255, 0.60); /* Adjust the opacity as needed */
 }
 
-
 section h2 {
     color: #007bff;
+    margin-bottom: 16px;
+}
+
+.section-meta {
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.research-list {
+    margin-top: 12px;
+    padding-left: 20px;
+}
+
+.research-list li {
+    margin-bottom: 10px;
+}
+
+.publication-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.publication-item {
+    padding-left: 16px;
+    border-left: 3px solid #007bff;
+}
+
+.pub-title {
+    font-weight: bold;
+    font-size: 1.02rem;
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+.pub-authors {
+    font-size: 0.92rem;
+    color: #444;
+    margin-bottom: 2px;
+}
+
+.pub-venue {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    #about .about-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
 }
 
 footer {
