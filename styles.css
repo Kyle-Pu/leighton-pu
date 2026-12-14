@@ -1,3 +1,40 @@
+/* Theme colors */
+:root {
+    color-scheme: light;
+
+    --bg: #f5f5f5;
+    --text: #333;
+    --accent: #007bff;
+    --link: #007bff;
+    --banner-bg: #007bff;
+    --banner-text: #fff;
+    --section-bg: rgba(255, 255, 255, 0.60);
+    --section-bg-alt: rgba(247, 247, 247, 0.60);
+    --meta-text: #555;
+    --authors-text: #444;
+    --venue-text: #666;
+    --border: #007bff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+
+        --bg: #0f1115;
+        --text: #d7dbe0;
+        --accent: #6cb2ff;
+        --link: #6cb2ff;
+        --banner-bg: #10243e;
+        --banner-text: #eaf1f8;
+        --section-bg: rgba(23, 27, 34, 0.60);
+        --section-bg-alt: rgba(17, 20, 26, 0.60);
+        --meta-text: #a3adba;
+        --authors-text: #b9c2cd;
+        --venue-text: #9aa4b1;
+        --border: #6cb2ff;
+    }
+}
+
 /* Reset default browser styles */
 body, h1, h2, h3, h4, h5, h6, p, ul, li {
     margin: 0;
@@ -7,7 +44,7 @@ body, h1, h2, h3, h4, h5, h6, p, ul, li {
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    color: #333;
+    color: var(--text);
 }
 
 /* Page layout */
@@ -16,7 +53,7 @@ html, body {
 }
 
 body {
-    background-color: #f5f5f5;
+    background-color: var(--bg);
 }
 
 /* Adjust the styles for the "About Me" section */
@@ -40,7 +77,7 @@ body {
 }
 
 a {
-    color: #007bff;
+    color: var(--link);
     text-decoration: none;
 }
 
@@ -66,8 +103,8 @@ a:hover {
 }
 
 header {
-    background-color: #007bff;
-    color: #fff;
+    background-color: var(--banner-bg);
+    color: var(--banner-text);
     text-align: center;
     padding: 20px;
 }
@@ -96,7 +133,7 @@ nav li {
 
 nav a {
     text-decoration: none;
-    color: #fff;
+    color: var(--banner-text);
 }
 
 nav a:hover {
@@ -107,26 +144,26 @@ nav a:hover {
 section {
     padding: 40px 0; /* Reduce spacing between sections */
     position: relative;
-    background-color: rgba(255, 255, 255, 0.60); /* Adjust the opacity as needed */
+    background-color: var(--section-bg); /* Adjust the opacity as needed */
 }
 
 /* Alternate background colors for sections */
 section:nth-child(even) {
-    background-color: rgba(247, 247, 247, 0.60); /* Adjust the opacity as needed */
+    background-color: var(--section-bg-alt); /* Adjust the opacity as needed */
 }
 
 section:nth-child(odd) {
-    background-color: rgba(255, 255, 255, 0.60); /* Adjust the opacity as needed */
+    background-color: var(--section-bg); /* Adjust the opacity as needed */
 }
 
 section h2 {
-    color: #007bff;
+    color: var(--accent);
     margin-bottom: 16px;
 }
 
 .section-meta {
     margin-bottom: 20px;
-    color: #555;
+    color: var(--meta-text);
     font-size: 0.95rem;
 }
 
@@ -148,7 +185,7 @@ section h2 {
 
 .publication-item {
     padding-left: 16px;
-    border-left: 3px solid #007bff;
+    border-left: 3px solid var(--border);
 }
 
 .pub-title {
@@ -160,13 +197,13 @@ section h2 {
 
 .pub-authors {
     font-size: 0.92rem;
-    color: #444;
+    color: var(--authors-text);
     margin-bottom: 2px;
 }
 
 .pub-venue {
     font-size: 0.9rem;
-    color: #666;
+    color: var(--venue-text);
 }
 
 @media (max-width: 600px) {
@@ -180,6 +217,6 @@ section h2 {
 footer {
     text-align: center;
     padding: 20px;
-    background-color: #007bff;
-    color: #fff;
+    background-color: var(--banner-bg);
+    color: var(--banner-text);
 }
